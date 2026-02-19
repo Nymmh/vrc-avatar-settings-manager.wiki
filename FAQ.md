@@ -48,7 +48,7 @@ If ASM is started while you're already in-game, switch to a different avatar and
 
 ## How can I share configs with other people?
 
-You can use the Copy Share Code function to copy a single configuration, which can be shared and imported by others. You can also export your configuration and send the file to a friend, who can then import it into their ASM. You can read the detailed explanation on exporting and importing [here](./detailed-export-import.md).
+You can use the Copy Share Code function to copy a single configuration, which can be shared and imported by others. You can also export your configuration and send the file to a friend, who can then import it into their ASM. You can read the detailed explanation on exporting and importing [here](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/Detailed-Export-&-Import-Guide).
 
 ## What does the Copy Share Code button do?
 
@@ -95,4 +95,4 @@ ASM will ask for confirmation twice before applying random changes to ensure you
 
 ## Can I include ASM configs with my commercial avatars?
 
-Yes! Avatar creators are welcome to include ASM-exported configurations and presets with their commercial avatar products. When doing so, please provide attribution by crediting Avatar Settings Manager and linking to the Github Repo (https://github.com/Nymmh/vrc-avatar-settings-manager) or Jinxxy (https://jinxxy.com/Nymh/ASM). This allows your customers to easily load and use the configurations you've created. See Section 3.2 of the [EULA](./terms.md#32-commercial-use-of-exported-configurations) for complete details.
+Yes! Avatar creators are welcome to include ASM-exported configurations and presets with their commercial avatar products. When doing so, please provide attribution by crediting Avatar Settings Manager and linking to the Github Repo (https://github.com/Nymmh/vrc-avatar-settings-manager) or Jinxxy (https://jinxxy.com/Nymh/ASM). This allows your customers to easily load and use the configurations you've created. See Section 3.2 of the [EULA](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/Terms#32-commercial-use-of-exported-configurations) for complete details.
