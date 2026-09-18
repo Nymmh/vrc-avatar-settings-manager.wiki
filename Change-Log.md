@@ -1,10 +1,12 @@
 # Version 1.1.0 - 2026-04-16
 
 ## Changes
+
 - Moved Import All and Export All from the footer to the Settings window.
 - Moved All Data buttons into tabs to reduce confusion and improve organization.
 
 ## Additions
+
 - Added Config Buffer:
 - - Helps apply saved configurations if your avatar struggles to apply them.
 - - Can be enabled in the Settings window.
@@ -18,6 +20,7 @@
 - - Will be used for backups and expanded functionality in the future.
 
 ## Fixes
+
 - Lighting settings are now preserved when applying saved configurations:
 - - Brightness will no longer reset to 0.
 - - Unsaved values (Avatar Parameters) will no longer reset to 0.
@@ -32,7 +35,7 @@
 - - Safer execution.
 - - Unmatched parameters are now set to 0.
 
-***
+---
 
 # Version 1: 2026 - 02 - 19
 

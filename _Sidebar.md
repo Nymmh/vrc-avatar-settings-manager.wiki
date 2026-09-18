@@ -1,0 +1,8 @@
+- [Home](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/Home)
+- [FAQ](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/FAQ)
+- [Export & Import Guide](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/Detailed-Export-%26-Import-Guide)
+- [Build From Source](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/Build-From-Source)
+- [Change Log](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/Change-Log)
+- [Avatar List](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/Avatar-List)
+- [EULA](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/EULA)
+- [Privacy Policy](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/Privacy-Policy)

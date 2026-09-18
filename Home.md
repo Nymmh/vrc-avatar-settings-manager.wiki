@@ -1,8 +1,8 @@
 # Avatar Settings Manager
 
 [![Discord](https://img.shields.io/discord/1351240463096615042?style=for-the-badge&logo=discord&logoColor=white&label=Discord&labelColor=%235865F2&color=%23323232)](https://discord.gg/rcCCkbDsY3)
-[![Jinxxy](https://github.com/Nymmh/vrc-avatar-settings-manager/raw/main/README/assets/jinxxy.png)](https://jinxxy.com/Nymh/ASM)
-[![VirusTotal](https://img.shields.io/badge/-VirusTotal-394EFF?style=for-the-badge&logo=virustotal&link=https%3A%2F%2Fwww.virustotal.com%2Fgui%2Ffile%2Fb8eda1f1ab78a4787174f0837b7524881888e491088bd396da8a4e4e51920432%2Fdetection)](https://www.virustotal.com/gui/file/b8eda1f1ab78a4787174f0837b7524881888e491088bd396da8a4e4e51920432/detection)
+[![Jinxxy](https://raw.githubusercontent.com/wiki/Nymmh/vrc-avatar-settings-manager/assets/jinxxy.png)](https://jinxxy.com/Nymh/ASM)
+[![VirusTotal](https://img.shields.io/badge/-VirusTotal-394EFF?style=for-the-badge&logo=virustotal&link=https%3A%2F%2Fwww.virustotal.com%2Fgui%2Ffile%2Fb8eda1f1ab78a4787174f0837b7524881888e491088bd396da8a4e4e51920432%2Fdetection)](https://www.virustotal.com/gui/file/0c96b6a3b39d34bd7f1ad8174e209e0684b723e5b94789bb0835f8c36fbcdc6e)
 
 Avatar Settings Manager(ASM) is a free comprehensive lightweight VRChat utility designed to preserve, manage, and share avatar parameter configurations. Never lose your avatar settings again, whether from accidental resets, avatar updates, or switching between variations. All without logging into your VRChat account.
 
@@ -50,7 +50,7 @@ For common questions, see the [FAQ](https://github.com/Nymmh/vrc-avatar-settings
 
 ## Building from source
 
-View the doc [here](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/Build-from-source) to build from source
+View the doc [here](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/Build-From-Source) to build from source
 
 ## Bug Reports & Feature Requests
 
@@ -64,7 +64,7 @@ ASM does not modify your game in anyway and uses features and data provided by V
 
 ## License
 
-ASM is proprietary software with source available for reference. By using ASM, you agree to the [End-User License Agreement (EULA)](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/Terms).
+ASM is proprietary software with source available for reference. By using ASM, you agree to the [End-User License Agreement (EULA)](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/EULA).
 
 ## Privacy
 
@@ -89,21 +89,21 @@ Avatar creators are welcome to include ASM exported configurations and presets w
 - Linking to the ASM download page: [https://github.com/Nymmh/vrc-avatar-settings-manager](https://github.com/Nymmh/vrc-avatar-settings-manager) or [https://jinxxy.com/Nymh/ASM](https://jinxxy.com/Nymh/ASM)
 - Do not distribute the ASM installer
 
-This allows your customers to easily load and use the configurations you've created. For more details, see Section 3.2 of the [EULA](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/Terms#32-commercial-use-of-exported-configurations).
+This allows your customers to easily load and use the configurations you've created. For more details, see Section 3.2 of the [EULA](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/EULA#32-commercial-use-of-exported-configurations).
 
 ## Screenshots
 
 ### Main
 
-![Main](https://github.com/Nymmh/vrc-avatar-settings-manager/raw/main/README/assets/screenshots/main.png)
+![Main](https://raw.githubusercontent.com/wiki/Nymmh/vrc-avatar-settings-manager/assets/screenshots/main.png)
 
 ### Settings
 
-![Settings](https://github.com/Nymmh/vrc-avatar-settings-manager/raw/main/README/assets/screenshots/settings.png)
+![Settings](https://raw.githubusercontent.com/wiki/Nymmh/vrc-avatar-settings-manager/assets/screenshots/settings.png)
 
 ### All Data
 
-![All Data 1](https://github.com/Nymmh/vrc-avatar-settings-manager/raw/main/README/assets/screenshots/allData_1.png)![All Data 2](https://github.com/Nymmh/vrc-avatar-settings-manager/raw/main/README/assets/screenshots/allData_2.png)
+![All Data 1](https://raw.githubusercontent.com/wiki/Nymmh/vrc-avatar-settings-manager/assets/screenshots/allData_1.png)![All Data 2](https://raw.githubusercontent.com/wiki/Nymmh/vrc-avatar-settings-manager/assets/screenshots/allData_2.png)
 
 Thank you, [Bobatea](https://tiplink.dev/), [Warm Truffle](https://x.com/animestuffzs), [Kas3y](https://www.youtube.com/@Kas3y_OV), [bAbe](https://x.com/AbehammVR), [Tamara](https://www.twitch.tv/tamara_vr), [Crossbarrel](https://x.com/CrossbarrelVR), [CrunchyFrajs](https://jinxxy.com/CrunchyFrajs), [Remi](https://jinxxy.com/AvatarsByRemi), [Angel Dust](https://x.com/Angel_DustVR), [Vexi](https://x.com/Vexi_VR), [Omega](https://x.com/The_OmegaTV), [LynxJinx](https://x.com/LynxJinxxy), and everyone who helped me.
 

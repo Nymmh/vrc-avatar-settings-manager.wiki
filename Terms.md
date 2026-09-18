@@ -31,7 +31,7 @@ You may include ASM exported configurations and presets in commercial avatar pro
 - You must include a link to one of the ASM download pages: https://github.com/Nymmh/vrc-avatar-settings-manager https://jinxxy.com/Nymh/ASM
 - Attribution must be visible to end users (e.g., in documentation, credits, or avatar description)
 - Example attribution: "Configurations created with Avatar Settings Manager (ASM) - https://github.com/Nymmh/vrc-avatar-settings-manager"
-- Exported configurations may be shared as individual config files, avatar exports, or as part of batch exports as described in the [Export & Import Guide](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/Detailed-Export-&-Import-Guide)
+- Exported configurations may be shared as individual config files, avatar exports, or as part of batch exports as described in the [Export & Import Guide](https://github.com/Nymmh/vrc-avatar-settings-manager/wiki/Detailed-Export-%26-Import-Guide)
 
 ## 4. Restrictions
 

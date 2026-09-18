@@ -10,7 +10,7 @@ This guide explains how to use ASM's export and import features to share configu
 
 ## Export All & Import All
 
-![Export All & Import All](https://github.com/Nymmh/vrc-avatar-settings-manager/raw/main/README/assets/footer.png)
+![Export All & Import All](https://raw.githubusercontent.com/wiki/Nymmh/vrc-avatar-settings-manager/assets/footer.png)
 
 Located in the footer of ASM:
 
@@ -21,7 +21,7 @@ Located in the footer of ASM:
 
 ### Load From File
 
-![Main Load From File button](https://github.com/Nymmh/vrc-avatar-settings-manager/raw/main/README/assets/main_Load_From_File.png)
+![Main Load From File button](https://raw.githubusercontent.com/wiki/Nymmh/vrc-avatar-settings-manager/assets/main_Load_From_File.png)
 
 Imports and immediately applies a configuration to your current avatar:
 
@@ -35,7 +35,7 @@ Imports and immediately applies a configuration to your current avatar:
 
 ### Upload From File
 
-![AllData Upload From File](https://github.com/Nymmh/vrc-avatar-settings-manager/raw/main/README/assets/allData_Upload_From_File.png)
+![AllData Upload From File](https://raw.githubusercontent.com/wiki/Nymmh/vrc-avatar-settings-manager/assets/allData_Upload_From_File.png)
 
 Imports avatar data or configurations without applying them:
 
@@ -50,7 +50,7 @@ Imports avatar data or configurations without applying them:
 
 ### Avatar Export
 
-![AllData Avatar Export](https://github.com/Nymmh/vrc-avatar-settings-manager/raw/main/README/assets/allData_Avatar_Export.png)
+![AllData Avatar Export](https://raw.githubusercontent.com/wiki/Nymmh/vrc-avatar-settings-manager/assets/allData_Avatar_Export.png)
 
 Exports all data for a specific avatar:
 
@@ -62,7 +62,7 @@ Exports all data for a specific avatar:
 
 ### Config Export
 
-![AllData Avatar Config Export](https://github.com/Nymmh/vrc-avatar-settings-manager/raw/main/README/assets/allData_Avatar_Config_Export.png)
+![AllData Avatar Config Export](https://raw.githubusercontent.com/wiki/Nymmh/vrc-avatar-settings-manager/assets/allData_Avatar_Config_Export.png)
 
 Exports a single configuration:
 
@@ -74,7 +74,7 @@ Exports a single configuration:
 
 ### Replace Params
 
-![AllData Avatar Replace Params](https://github.com/Nymmh/vrc-avatar-settings-manager/raw/main/README/assets/allData_Replace_Params.png)
+![AllData Avatar Replace Params](https://raw.githubusercontent.com/wiki/Nymmh/vrc-avatar-settings-manager/assets/allData_Replace_Params.png)
 
 Updates an existing configuration's parameters from a Config Export file:
 
