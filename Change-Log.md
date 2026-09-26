@@ -1,3 +1,20 @@
+# Version 1.1.3 - 2026-09-25
+
+## Fixes
+
+- Should hopefully fix parameter collision
+
+# Version 1.1.2 - 2026-09-25
+
+## Changes
+
+- Changed OSC memory management so should use less now and manage itself better
+
+## Fixes
+
+- Fixes avatar polling
+- Fixed a bug where removed parameters still trying to match
+
 # Version 1.1.1 - 2026-09-17
 
 ## Fixes
