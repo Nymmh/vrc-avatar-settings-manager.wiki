@@ -1,3 +1,24 @@
+# Version 1.2.2 - 2026-12-18
+
+## Changes
+
+- Trying to open ASM a second time will now bring the existing window to focus
+- ASM will now check that it can write to its data and export locations at start up
+
+## Additions
+
+- If startup fails, it will now explain what step failed and offers a restart
+- Will now save a startup log in its logs folder
+- Added diagnostic logging for OSC
+
+## Fixes
+
+- Closing during startup now cancels pending work and closes the database
+- Fixed avatar and OSC port detection when VRC log reads return only part of the requested data
+- Fixed OSC failing to get packets from VRC on some startups
+- Another attempt at fixing VRCFury parameter applying
+- Adjusted some path resolution
+
 # Version 1.2.1 - 2026-12-04
 
 ## Fixes
